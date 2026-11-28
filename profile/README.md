@@ -7,6 +7,10 @@
 <h1 align="center">Your Invitation</h1>
 
 <p align="center">
+  <img src="https://i.pinimg.com/originals/49/23/29/492329d446c422b0483677d0318ab4fa.gif" alt="Animated Divider">
+</p>
+
+<p align="center">
   <strong>Enterprise Centralized Multi-Tenant Digital Invitation & Event Website Platform</strong>
 </p>
 
