@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Your-Invitation">
-    <img src="https://raw.githubusercontent.com/Your-Invitation/Your-Invitation-Centralized-Dashboard/main/public/logo/logo.png" alt="Your Invitation Logo" width="130" height="130" style="border-radius: 24px;">
+    <img src="https://github.com/Your-Invitation/Your-Invitation-Centralized-Dashboard/blob/main/public/logo/logo.png" alt="Your Invitation Logo" width="130" height="130" style="border-radius: 24px;">
   </a>
 </p>
 
